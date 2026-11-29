@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261129">
 <script src="../site.js"></script>
 <style>
   .board-page { min-height: 100vh; display: flex; align-items: center; padding: 28px 0 48px; text-align: center; }
@@ -22,10 +22,11 @@
   .board-page .lead-in { color: #24306e; font-size: 18px; margin: 0 0 20px; }
   .qsteps { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 10px; text-align: right; }
   .qsteps li { display: flex; gap: 12px; align-items: center; color: #24306e; font-size: 17px; font-weight: 500; }
-  .qsteps b { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-family: "Lachish", sans-serif; background: var(--pink); }
+  .qsteps b { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-family: "Lachish", sans-serif; background: #d90f85; }
   .ctas-col { display: grid; gap: 14px; }
   .ctas-col .btn { width: 100%; box-sizing: border-box; }
   .note { color: #4a5590; font-size: 14px; margin: 16px 0 0; }
+  .board-a11y { margin: 14px 0 0; font-size: 14px; color: #4a5590; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -59,6 +60,7 @@
         <a class="btn green" id="d-android">הורדה מ-Google Play</a>
         <p class="note">כדי לחבר את הלוח, סרקו את הקוד שעל האריזה עם הטלפון.</p>
       </div>
+      <p class="board-a11y"><a href="../accessibility.html">הצהרת נגישות</a></p>
     </div>
   </div>
 </main>
