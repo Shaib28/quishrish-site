@@ -3,7 +3,7 @@
 const SITE = {
   buyUrl: null,          // קישור לרכישת הלוח באתר החנות הקיים
   appStoreUrl: null,     // יתעדכן כשהאפליקציה תעלה ל-App Store
-  playStoreUrl: null,    // יתעדכן כשהאפליקציה תעלה ל-Google Play
+  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.quishrish.game',
   email: 'hello@quishrish.com',
 };
 
