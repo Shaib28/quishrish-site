@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>המדריך למשחק — QUISHRISH</title>
+<meta name="description" content="המדריך למשחק QUISHRISH: איך מתחילים, הכירו את הלוח, ו־5 המשחקים בקצרה.">
+<meta property="og:image" content="https://quishrish.com/img/og.jpg">
+<meta name="theme-color" content="#1b1468">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="he" href="https://quishrish.com/guide.html">
+<link rel="alternate" hreflang="en" href="https://quishrish.com/en/guide.html">
+<link rel="stylesheet" href="style.css?v=20261203">
+<script src="site.js?v=20261201" defer></script>
+<style>
+.guide { padding-top: 0; }
+.g-frame { height: 56px; background: url("img/guide/frame_top.webp") repeat-x left top / auto 56px; }
+.g-frame.bot { background-image: url("img/guide/frame_bot.webp"); background-position: left bottom; margin-top: 30px; }
+.g-hero { text-align: center; padding: 18px 0 8px; position: relative; }
+.g-ribbon { display: inline-block; background: linear-gradient(180deg,#ff5fb4 0%,#ff1f8e 55%,#c8006a 100%); border: 4px solid #fff; outline: 3px solid #1d0f5e; border-radius: 999px; box-shadow: 0 6px 0 #1d0f5e; padding: 8px 34px 12px; margin: 10px auto 14px; }
+.g-ribbon h1 { margin: 0; color: #fff; font-size: clamp(30px, 6vw, 52px); paint-order: stroke fill; -webkit-text-stroke: 7px #1d0f5e; line-height: 1.1; }
+.g-sub { font-family: "Lachish", sans-serif; font-weight: 800; font-size: clamp(19px, 3vw, 26px); color: #fff; text-shadow: 0 3px 0 #1d0f5e; margin: 0 0 4px; }
+.g-sub2 { opacity: .92; margin: 0; }
+.g-sticker { position: absolute; width: clamp(80px, 12vw, 130px); top: 0; inset-inline-end: 2%; transform: rotate(12deg); }
+.g-char { position: absolute; width: clamp(64px, 9vw, 110px); top: 40px; inset-inline-start: 3%; transform: rotate(-12deg); }
+.g-chip { display: table; margin: 34px auto 26px; background: #ffd400; color: #1d0f5e; border: 3px solid #1d0f5e; border-radius: 999px; box-shadow: 0 4px 0 #1d0f5e; padding: 4px 22px 7px; font-family: "Lachish", sans-serif; font-weight: 800; font-size: 24px; line-height: 1.3; text-shadow: none; transform: rotate(-1.5deg); }
+.g-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.g-step { --c: #ff1f8e; background: #fff; color: #1d0f5e; border: 5px solid var(--c); border-radius: 24px; box-shadow: 0 6px 0 #1d0f5e; padding: 34px 18px 20px; text-align: center; position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.g-step .n { position: absolute; top: -24px; inset-inline-start: 50%; transform: translateX(-50%); width: 48px; height: 48px; border-radius: 50%; background: var(--c); border: 3px solid #1d0f5e; box-shadow: 0 3px 0 #1d0f5e; color: #fff; font: 30px/42px "CherryBomb", sans-serif; paint-order: stroke fill; -webkit-text-stroke: 3px #1d0f5e; }
+[dir="rtl"] .g-step .n { transform: translateX(50%); }
+.g-step h3 { color: var(--cd); font-size: 30px; margin: 0; }
+.g-step p { color: #1d0f5e; margin: 0; font-weight: 500; line-height: 1.45; }
+.g-step .vis { margin-top: auto; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.g-step .vis .btn { font-size: 17px; padding: 9px 20px; }
+.g-step .phone { width: 110px; transform: rotate(-6deg); }
+.g-step small { color: #4a5590; font-size: 15px; }
+.g-board { display: grid; grid-template-columns: 300px 1fr; gap: 34px; align-items: center; margin-top: 10px; }
+.g-board .pic { position: relative; transform: rotate(-3deg); }
+.g-board .pic img { border-radius: 14px; border: 5px solid #fff; outline: 3px solid #1d0f5e; box-shadow: 0 7px 0 #1d0f5e; }
+.pin { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; background: #ff1f8e; border: 3px solid #fff; outline: 2px solid #1d0f5e; color: #fff; font: 20px/28px "CherryBomb", sans-serif; text-align: center; }
+.g-legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.g-legend li { display: flex; align-items: center; gap: 12px; background: #fff; color: #1d0f5e; border: 3px solid #1d0f5e; border-radius: 999px; box-shadow: 0 4px 0 #1d0f5e; padding: 8px 18px 9px 10px; }
+[dir="rtl"] .g-legend li { padding: 8px 10px 9px 18px; }
+.g-legend .pin { position: static; margin: 0; flex: none; }
+.g-legend b { font-family: "Lachish", sans-serif; font-weight: 800; color: #c8006a; font-size: 21px; }
+.g-facts { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 34px 0 0; padding: 0; list-style: none; }
+.g-facts li { background: #1d0f5e; border: 3px solid #fff; border-radius: 999px; padding: 6px 20px 8px; font-family: "Lachish", sans-serif; font-weight: 800; font-size: 19px; }
+.g-games { display: grid; gap: 22px; }
+.g-game { --c: #ff1f8e; display: grid; grid-template-columns: 240px 1fr; background: #fff; color: #1d0f5e; border: 5px solid var(--c); border-radius: 26px; box-shadow: 0 6px 0 #1d0f5e; overflow: hidden; scroll-margin-top: 90px; }
+.g-game .side { background: linear-gradient(160deg, color-mix(in srgb, var(--c) 45%, #fff), var(--c)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 18px; border-inline-end: 4px solid #1d0f5e; }
+.g-game .side img { max-height: 120px; width: auto; }
+.g-game .tags { display: flex; gap: 8px; }
+.g-game .tags span { background: #fff; border: 2px solid #1d0f5e; border-radius: 999px; padding: 1px 12px 3px; font-weight: 700; font-size: 15px; }
+.g-game .txt { padding: 18px 24px 20px; }
+.g-game .hook { font-family: "Lachish", sans-serif; font-weight: 800; color: var(--cd); font-size: 25px; line-height: 1.2; margin: 0 0 10px; }
+.g-game .hook em { font-style: normal; display: inline-block; background: #ffe36b; color: #1d0f5e; border-radius: 999px; padding: 0 12px 2px; font-size: 16px; vertical-align: middle; margin-inline-start: 8px; }
+.g-game ol { list-style: none; counter-reset: s; margin: 0 0 12px; padding: 0; display: grid; gap: 7px; }
+.g-game li { counter-increment: s; position: relative; padding-inline-start: 38px; line-height: 1.45; font-weight: 500; }
+.g-game li::before { content: counter(s); position: absolute; inset-inline-start: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--c); border: 2px solid #1d0f5e; color: #fff; font: 17px/23px "CherryBomb", sans-serif; text-align: center; }
+.g-game .win { background: #fff5c2; border: 2px solid #f0c400; border-radius: 14px; padding: 8px 14px 10px; font-weight: 700; }
+.g-game .tip { margin: 10px 0 0; font-size: 16px; color: #3a2d7a; }
+.g-game .more { display: inline-block; margin-top: 10px; color: var(--cd); font-weight: 700; }
+.g-coll { text-align: center; margin: 30px auto 0; max-width: 720px; background: #fff; color: #1d0f5e; border: 3px solid #1d0f5e; border-radius: 22px; box-shadow: 0 4px 0 #1d0f5e; padding: 12px 20px 14px; }
+.g-coll b { color: #c8006a; }
+@media (max-width: 860px) {
+  .g-steps { grid-template-columns: 1fr; gap: 38px; }
+  .g-board { grid-template-columns: 1fr; }
+  .g-board .pic { max-width: 280px; margin: 0 auto; }
+  .g-game { grid-template-columns: 1fr; }
+  .g-game .side { border-inline-end: 0; border-bottom: 4px solid #1d0f5e; flex-direction: row; flex-wrap: wrap; }
+  .g-game .side img { max-height: 90px; }
+  .g-sticker, .g-char { display: none; }
+}
+/* English: Lachish has no Latin glyphs */
+html[lang="en"] .g-sub, html[lang="en"] .g-chip, html[lang="en"] .g-legend b, html[lang="en"] .g-facts li, html[lang="en"] .g-game .hook, html[lang="en"] .g-ribbon h1, html[lang="en"] .g-step h3 { font-family: "Titan", sans-serif; font-weight: 400; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="nav-logo" href="./"><img src="img/logo.webp" alt="QUISHRISH" width="900" height="492"></a>
+  <button class="nav-toggle" aria-label="תפריט" aria-expanded="false">☰</button>
+  <ul class="nav-links">
+    <li><a href="./">בית</a></li>
+    <li><a href="games.html">המשחקים</a></li>
+    <li><a href="guide.html" aria-current="page">מדריך</a></li>
+    <li><a href="./#app">האפליקציה</a></li>
+    <li><a href="./#buy">לרכישה</a></li>
+    <li><a href="support.html">שאלות ותמיכה</a></li>
+    <li><a class="lang-switch" href="en/guide.html" hreflang="en" lang="en">English</a></li>
+  </ul>
+</header>
+
+<main class="guide">
+  <div class="g-frame" aria-hidden="true"></div>
+  <section style="padding-top:10px">
+    <div class="wrap">
+      <div class="g-hero">
+        <img class="g-sticker" src="img/guide/sticker.webp" alt="" aria-hidden="true">
+        <img class="g-char" src="img/guide/char_pink.webp" alt="" aria-hidden="true">
+        <div class="g-ribbon"><h1>המדריך למשחק</h1></div>
+        <p class="g-sub">הלוח הוא המגרש. הטלפון הוא השופט!</p>
+        <p class="g-sub2">כל מה שצריך כדי להתחיל לשחק, בדף אחד.</p>
+      </div>
+
+      <h2 class="g-chip">מתחילים ב־3 צעדים!</h2>
+      <div class="g-steps">
+        <div class="g-step" style="--c:#ff1f8e;--cd:#c8006a"><div class="n">1</div>
+          <h3>סורקים</h3>
+          <p>את הקוד שעל האריזה עם המצלמה של הטלפון.</p>
+          <div class="vis"><small>כבר כאן? דלגו לשלב 2.</small></div>
+        </div>
+        <div class="g-step" style="--c:#10b8ff;--cd:#0068c9"><div class="n">2</div>
+          <h3>מורידים</h3>
+          <p>את האפליקציה החינמית QUISHRISH.</p>
+          <div class="vis">
+            <a class="btn small" data-link="appStoreUrl" data-soon="App Store — בקרוב"> App Store</a>
+            <a class="btn small blue" data-link="playStoreUrl">▶ Google Play</a>
+          </div>
+        </div>
+        <div class="g-step" style="--c:#2fd36b;--cd:#0e8f3e"><div class="n">3</div>
+          <h3>משחקים!</h3>
+          <p>פותחים את האפליקציה ובוחרים משחק. היא סופרת, משמיעה צלילים ושומרת ניקוד.</p>
+          <div class="vis"><img class="phone" src="img/guide/phone.webp" alt="" loading="lazy" width="300" height="406"></div>
+        </div>
+      </div>
+
+      <h2 class="g-chip" style="background:#10b8ff;color:#fff">הכירו את הלוח!</h2>
+      <div class="g-board">
+        <div class="pic">
+          <img src="img/board.webp" alt="לוח QUISHRISH" loading="lazy" width="900" height="1332">
+          <span class="pin" style="left:50%;top:47.5%">1</span>
+          <span class="pin" style="left:13%;top:8%">2</span>
+          <span class="pin" style="left:30%;top:22%">3</span>
+          <span class="pin" style="left:50%;top:30%">4</span>
+          <span class="pin" style="left:80%;top:43%">5</span>
+        </div>
+        <ol class="g-legend">
+          <li><span class="pin">1</span><span><b>ג'קפוט</b> · במרכז הלוח, כאן שמים את הסקווישי</span></li>
+          <li><span class="pin">2</span><span><b>סימוני ידיים</b> · לכל שחקן בצד שלו</span></li>
+          <li><span class="pin">3</span><span><b>עיגולי הסידור</b> · 5 לכל שחקן, לקוויש אורדר</span></li>
+          <li><span class="pin">4</span><span><b>אזורי BOOM!</b> · הקו של כל שחקן</span></li>
+          <li><span class="pin">5</span><span><b>המטרה</b> · 10 · 20 · 50 · ג'קפוט 100</span></li>
+        </ol>
+      </div>
+      <ul class="g-facts">
+        <li>2 שחקנים</li><li>גילאי 6+</li><li>בלי פרסומות ובלי רכישות</li><li>עובד בלי אינטרנט</li>
+      </ul>
+
+      <h2 class="g-chip">5 משחקים. שופט אחד!</h2>
+      <div class="g-games">
+      <article id="snap" class="g-game" style="--c:#ff1f8e;--cd:#c8006a">
+        <div class="side"><img src="img/title_snap.webp" alt="קוויש סנאפ" loading="lazy" width="700" height="300"><div class="tags"><span>מהירות</span><span>ריכוז</span></div></div>
+        <div class="txt">
+          <p class="hook">רק כשהסנאפ נשמע, חוטפים!</p>
+          <ol><li>סקווישי על הג'קפוט וידיים על הסימונים. לוחצים "מוכנים!".</li><li>השעון מתקתק, וזמן ההמתנה אקראי, אז אין טעם לנחש.</li><li>שמעתם סנאפ? חוטפים!</li></ol>
+          <p class="win">🏆 מי שחטף ראשון מקבל נקודה. מי שהרים יד לפני הצליל, הנקודה הולכת ליריב.</p>
+          <p class="tip">💡 <b>על סקווישים:</b> המנצח לוקח את הסקווישי. <b>פרו צלילים:</b> יש צלילים מטעים. <b>פרו צבעים:</b> 4 סקווישים על ורוד, צהוב, תכלת ושחור, וחוטפים רק את הצבע שהוכרז. לבד? מצב אימון.</p>
+          <a class="more" href="games.html#snap">לחוקים המלאים ←</a>
+        </div>
+      </article>
+      <article id="arrow" class="g-game" style="--c:#10b8ff;--cd:#0068c9">
+        <div class="side"><img src="img/title_arrow.webp" alt="קוויש חץ" loading="lazy" width="700" height="300"><div class="tags"><span>דיוק</span><span>תזמון</span></div></div>
+        <div class="txt">
+          <p class="hook">קרב חצים על עיגול מסתובב. <em>📱 משחקים על מסך הטלפון</em></p>
+          <ol><li>מניחים את הטלפון בין שניכם. לכל אחד יש קשת בצד שלו.</li><li>בתורות לוחצים על הקשת ויורים על המטרות שעל העיגול. פגיעה נותנת עוד חץ (עד 3 ברצף), ופספוס מעביר את התור.</li><li>כל פגיעה דוחפת את העיגול לעבר היריב. קופסת הפתעה שולחת לו ברווזון, נפיחה או שינה!</li></ol>
+          <p class="win">🏆 העיגול הגיע לקשת של היריב? לוקחים ממנו סקווישי. הראשון שלוקח 3 מנצח.</p>
+          <p class="tip">💡 אין עם מי לשחק? מול המחשב, או אימון לבד עד 3 כוכבים.</p>
+          <a class="more" href="games.html#arrow">לחוקים המלאים ←</a>
+        </div>
+      </article>
+      <article id="order" class="g-game" style="--c:#2fd36b;--cd:#0e8f3e">
+        <div class="side"><img src="img/title_order.webp" alt="קוויש אורדר" loading="lazy" width="700" height="300"><div class="tags"><span>זיכרון</span><span>מהירות</span></div></div>
+        <div class="txt">
+          <p class="hook">תסתכלו טוב, יש לכם רק 5 שניות!</p>
+          <ol><li>בוחרים עד כמה נקודות משחקים, והגלגל מגריל מי מפענח ראשון.</li><li>המפענח מסתובב. השחקן השני מסדר שורת סקווישים על העיגולים ומצלם אותה באפליקציה.</li><li>המפענח מסתכל 5 שניות ומסתובב שוב. השני מערבב, ולמפענח יש 15 שניות להחזיר את הסדר.</li></ol>
+          <p class="win">🏆 משווים לתמונה: סדר נכון שווה נקודה. ואז מתחלפים בתפקידים.</p>
+          <p class="tip">⚠️ <b>אסור להציץ!</b></p>
+          <a class="more" href="games.html#order">לחוקים המלאים ←</a>
+        </div>
+      </article>
+      <article id="boom" class="g-game" style="--c:#8b3dff;--cd:#5a14c4">
+        <div class="side"><img src="img/title_boom.webp" alt="קוויש בום" loading="lazy" width="700" height="300"><div class="tags"><span>אומץ</span><span>תגובה</span></div></div>
+        <div class="txt">
+          <p class="hook">הפתיל בוער… אצל מי הסקווישי יהיה כשזה יתפוצץ?</p>
+          <ol><li>בוחרים מה עושים לפני כל העברה (לחיצה אחת, הקפצה או עצירה על הג'קפוט) וכמה פיצוצים עד להפסד.</li><li>לוחצים "הפעל טיימר" ומעבירים את הסקווישי מצד לצד. אחרי כל הנחה מחזירים את הידיים לסימונים!</li><li>BOOM! עוצרים, ולוחצים על מי שהסקווישי אצלו.</li></ol>
+          <p class="win">🏆 היריב מקבל נקודה. זמן הפיצוץ אקראי, בלי רמזים.</p>
+          
+          <a class="more" href="games.html#boom">לחוקים המלאים ←</a>
+        </div>
+      </article>
+      <article id="target" class="g-game" style="--c:#ffb800;--cd:#a86400">
+        <div class="side"><img src="img/title_target.webp" alt="קוויש טארגט" loading="lazy" width="700" height="300"><div class="tags"><span>דיוק</span><span>חשבון</span></div></div>
+        <div class="txt">
+          <p class="hook">קולעים ויורדים בנקודות, עד בדיוק 0!</p>
+          <ol><li>בוחרים עם כמה נקודות מתחילים (למשל 200), והגלגל מגריל מי ראשון.</li><li>מניחים את הטלפון לרוחב על השולחן, ובתורות זורקים סקווישי על המטרה.</li><li>לוחצים באפליקציה איפה הוא נחת: 10, 20, 50 או ג'קפוט 100. מחוץ למטרה זו החטאה.</li></ol>
+          <p class="win">🏆 הראשון שמגיע בדיוק ל־0 מנצח. פגיעה שמורידה מתחת ל־0 לא נספרת.</p>
+          
+          <a class="more" href="games.html#target">לחוקים המלאים ←</a>
+        </div>
+      </article>
+      </div>
+      <p class="g-coll">📸 <b>האוסף שלי:</b> מצלמים את הסקווישים שלכם, נותנים להם שמות ובונים אוסף.<br>החוקים המלאים באפליקציה, תחת "איך משחקים?"</p>
+    </div>
+  </section>
+  <div class="g-frame bot" aria-hidden="true"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="flogo" src="img/logo.webp" alt="QUISHRISH" width="900" height="492" loading="lazy">
+    <nav>
+      <a href="./">בית</a>
+      <a href="support.html">שאלות ותמיכה</a>
+      <a href="privacy.html">מדיניות פרטיות</a>
+      <a href="accessibility.html">הצהרת נגישות</a>
+      <a data-email href="#"></a>
+    </nav>
+    <small>© <span data-year></span> QUISHRISH. כל הזכויות שמורות.</small>
+  </div>
+</footer>
+
+</body>
+</html>

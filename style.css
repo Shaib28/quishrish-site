@@ -63,6 +63,9 @@ h3 { font-size: 24px; }
   font-family: "Lachish", sans-serif; font-weight: 700; font-size: 18px;
 }
 .nav-links a:hover, .nav-links a[aria-current="page"] { background: rgba(255, 255, 255, .16); }
+/* 7 items since the Guide page: no wrapping, and tighter padding between the mobile menu and wide screens */
+.nav-links a { white-space: nowrap; }
+@media (min-width: 861px) and (max-width: 1060px) { .nav-links { gap: 2px; } .nav-links a { padding: 8px 9px; font-size: 17px; } }
 .nav-toggle { display: none; background: none; border: 0; color: #fff; font-size: 30px; cursor: pointer; padding: 4px 8px; }
 
 /* ---------- כפתורים "ג'לי" ---------- */
