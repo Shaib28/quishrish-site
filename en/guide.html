@@ -62,6 +62,18 @@
 .g-game li { counter-increment: s; position: relative; padding-inline-start: 38px; line-height: 1.45; font-weight: 500; }
 .g-game li::before { content: counter(s); position: absolute; inset-inline-start: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--c); border: 2px solid #1d0f5e; color: #fff; font: 17px/23px "CherryBomb", sans-serif; text-align: center; }
 .g-game .win { background: #fff5c2; border: 2px solid #f0c400; border-radius: 14px; padding: 8px 14px 10px; font-weight: 700; }
+.g-game .more.vid { margin-inline-start: 18px; }
+.g-vbtn { display: inline-block; margin-top: 14px; background: #ff1f8e; color: #fff; border: 3px solid #1d0f5e; border-radius: 999px; box-shadow: 0 4px 0 #1d0f5e; padding: 6px 22px 9px; font-family: "Lachish", sans-serif; font-weight: 800; font-size: 22px; text-decoration: none; }
+html[lang="en"] .g-vbtn, html[lang="en"] .v-card h3, html[lang="en"] .v-soon b { font-family: "Titan", sans-serif; font-weight: 400; }
+.v-grid { align-items: start; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 26px; margin-top: 10px; }
+.v-card { --c: #ff1f8e; background: #fff; color: #1d0f5e; border: 5px solid var(--c); border-radius: 24px; box-shadow: 0 6px 0 #1d0f5e; padding: 14px; scroll-margin-top: 90px; display: flex; flex-direction: column; gap: 10px; }
+.v-card .ttl { height: 86px; display: flex; align-items: center; justify-content: center; }
+.v-card .ttl img { max-height: 86px; max-width: 100%; width: auto; }
+.v-card video, .v-soon { width: 100%; aspect-ratio: 9 / 16; border-radius: 16px; border: 3px solid #1d0f5e; background: #1b1468; display: block; }
+.v-soon { aspect-ratio: auto; height: 120px; background: linear-gradient(160deg, color-mix(in srgb, var(--c) 45%, #fff), var(--c)); display: flex; align-items: center; justify-content: center; }
+.v-soon b { background: #fff; border: 3px solid #1d0f5e; border-radius: 999px; padding: 4px 20px 7px; font-family: "Lachish", sans-serif; font-weight: 800; font-size: 22px; transform: rotate(-3deg); }
+.v-card small { text-align: center; color: #3a2d7a; font-weight: 500; }
+.v-card .more { text-align: center; }
 .g-game .tip { margin: 10px 0 0; font-size: 16px; color: #3a2d7a; }
 .g-game .more { display: inline-block; margin-top: 10px; color: var(--cd); font-weight: 700; }
 .g-coll { text-align: center; margin: 30px auto 0; max-width: 720px; background: #fff; color: #1d0f5e; border: 3px solid #1d0f5e; border-radius: 22px; box-shadow: 0 4px 0 #1d0f5e; padding: 12px 20px 14px; }
@@ -108,6 +120,7 @@ html[lang="en"] .g-sub, html[lang="en"] .g-chip, html[lang="en"] .g-legend b, ht
         <div class="g-ribbon"><h1>How to play</h1></div>
         <p class="g-sub">The board is the arena. The phone is the referee!</p>
         <p class="g-sub2">Everything you need to start playing, on one page.</p>
+        <a class="g-vbtn" href="videos.html">▶ Video tutorials</a>
       </div>
 
       <h2 class="g-chip">Start in 3 steps!</h2>
@@ -163,7 +176,7 @@ html[lang="en"] .g-sub, html[lang="en"] .g-chip, html[lang="en"] .g-legend b, ht
           <ol><li>Squishy on the jackpot, hands on the marks. Tap "Ready!".</li><li>The clock ticks and the wait is random, so there's no point guessing.</li><li>Hear the SNAP? Grab!</li></ol>
           <p class="win">🏆 First to grab gets a point. Lift a hand before the sound and the point goes to your rival.</p>
           <p class="tip">💡 <b>For squishies:</b> the winner takes the squishy. <b>Pro Sounds:</b> tricky decoy sounds. <b>Pro Colors:</b> 4 squishies on pink, yellow, blue and black, and you grab only the color that is called. Alone? Practice mode.</p>
-          <a class="more" href="games.html#snap">Full rules →</a>
+          <a class="more" href="games.html#snap">Full rules →</a><a class="more vid" href="videos.html#snap">▶ Video tutorial</a>
         </div>
       </article>
       <article id="arrow" class="g-game" style="--c:#10b8ff;--cd:#0068c9">
