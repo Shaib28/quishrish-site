@@ -66,6 +66,9 @@
 .g-game .more { display: inline-block; margin-top: 10px; color: var(--cd); font-weight: 700; }
 .g-coll { text-align: center; margin: 30px auto 0; max-width: 720px; background: #fff; color: #1d0f5e; border: 3px solid #1d0f5e; border-radius: 22px; box-shadow: 0 4px 0 #1d0f5e; padding: 12px 20px 14px; }
 .g-coll b { color: #c8006a; }
+.g-step .qr { width: 150px; height: 150px; border: 3px solid #1d0f5e; border-radius: 12px; background: #fff; }
+.g-step .onphone { display: none; }
+@media (max-width: 860px) and (pointer: coarse) { .g-step .qr, .g-step .qrref { display: none; } .g-step .onphone { display: block; } }
 @media (max-width: 860px) {
   .g-steps { grid-template-columns: 1fr; gap: 38px; }
   .g-board { grid-template-columns: 1fr; }
@@ -111,8 +114,8 @@ html[lang="en"] .g-sub, html[lang="en"] .g-chip, html[lang="en"] .g-legend b, ht
       <div class="g-steps">
         <div class="g-step" style="--c:#ff1f8e;--cd:#c8006a"><div class="n">1</div>
           <h3>Scan</h3>
-          <p>the code on the packaging with your phone's camera.</p>
-          <div class="vis"><small>Already here? Skip to step 2.</small></div>
+          <p>the code on the packaging<span class="qrref"> (or this one)</span> with your phone's camera.</p>
+          <div class="vis"><img class="qr" src="../img/guide/qr_board.svg" alt="QR" width="160" height="160"><small class="onphone">Already here? Skip to step 2.</small></div>
         </div>
         <div class="g-step" style="--c:#10b8ff;--cd:#0068c9"><div class="n">2</div>
           <h3>Download</h3>
