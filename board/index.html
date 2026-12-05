@@ -69,6 +69,8 @@
   const APP_STORE = (typeof SITE !== 'undefined' && SITE.appStoreUrl) || 'https://www.apple.com/app-store/';
   const PLAY_STORE = (typeof SITE !== 'undefined' && SITE.playStoreUrl) || 'https://play.google.com/store/apps';
   const PKG = 'com.quishrish.game';
+  const NO_APP_STORE = !(typeof SITE !== 'undefined' && SITE.appStoreUrl);   // כשתהיה כתובת App Store ב-site.js, חוזר לבד לחנות
+  const WEB_PLAY = '/beta/';
 
   // הקוד מהברקוד (?k=...) עובר כמו שהוא לאפליקציה, והיא בודקת אותו
   const k = new URLSearchParams(location.search).get('k') || '';
@@ -89,9 +91,15 @@
     $('ios').hidden = false;
     $('ios-store').href = APP_STORE;
     $('ios-open').href = appLink;
+    if (NO_APP_STORE) {
+      // עד שאפל יאשרו: משחקים בדפדפן
+      $('ios-store').href = WEB_PLAY; $('ios-store').textContent = 'לשחק עכשיו בדפדפן';
+      $('ios-open').hidden = true;
+    }
   } else {
     $('desktop').hidden = false;
-    $('d-ios').href = APP_STORE;
+    $('d-ios').href = NO_APP_STORE ? WEB_PLAY : APP_STORE;
+    if (NO_APP_STORE) $('d-ios').textContent = 'לשחק עכשיו בדפדפן';
     $('d-android').href = PLAY_STORE;
   }
 </script>
