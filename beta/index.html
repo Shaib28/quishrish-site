@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he">
   <head>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <title>QUISHRISH</title>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
@@ -22,6 +22,8 @@
         height: 100%;
         flex: 1;
       }
+          /* QUISHRISH: מסך נעול — בלי זום בהקשה כפולה, בלי גלילה/גומייה בספארי */
+      html, body { position: fixed; inset: 0; width: 100%; overflow: hidden; overscroll-behavior: none; touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; background: #1B2FD0; }
     </style>
   </head>
 
@@ -32,6 +34,6 @@
     </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/beta/_expo/static/js/web/index-eab7cefa60500a56eac9cc49871fb07f.js" defer></script>
+  <script src="/beta/_expo/static/js/web/index-edf183bb628b63fea9ef32762ad67aa0.js" defer></script>
 </body>
 </html>
